@@ -1,1 +1,1 @@
-test
+© InWords team.
