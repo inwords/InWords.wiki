@@ -12,5 +12,5 @@ To add an account you need to send a request to:
 
 	http://chatqq.ru/api/auth/registration
 
-*Sample*
+### Sample
 //todo
