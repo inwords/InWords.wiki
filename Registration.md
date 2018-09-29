@@ -1,5 +1,5 @@
-Для того, чтобы добавить пользователя в систему, используется токен простая форма регистрации. 
-Отправляется POST со схемой из тела (FromBody). 
+To add a user in the system, a simple registration form token is used. 
+Goes POST with the diagram from the body (FromBody).
 
 ```json
 {
@@ -8,6 +8,9 @@
 }
 ```
 
-Чтобы добавить аккаунт необходимо запрос отправить на:
+To add an account you need to send a request to:
 
 	http://chatqq.ru/api/auth/registration
+
+*Sample*
+//todo
