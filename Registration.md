@@ -13,7 +13,8 @@ To add an account you need to send a request to:
 	http://chatqq.ru/api/auth/registration
 
 ### Sample
+```java
 @POST("/api/auth/token")
 Observable<AuthToken> getToken(@Header("Authorization") String credentials);
-
+```
 //todo credentials explanation
