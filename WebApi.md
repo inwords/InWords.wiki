@@ -21,8 +21,8 @@ Put **UserInfo**
       
       api/values/GetRole
 
-#### Add WordPairs
+#### Add WordTranslation
       
-      api/values/GetRole
+      api/words/addpair
 
 
