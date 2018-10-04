@@ -3,7 +3,6 @@ Authorize access only
 ### Sample
 
 POST /api/words/addpair
-_Request body_
 ```json
 [{
    "id":1,
