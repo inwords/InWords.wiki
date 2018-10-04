@@ -1,3 +1,5 @@
+Authorize access only
+
 ### Sample
 
 POST /api/words/addpair
@@ -15,7 +17,6 @@ _Request body_
 }]
 ```
 
-
 #### Server Answer
 ```json
 [{
@@ -31,7 +32,8 @@ _Request body_
 
 
 
-### Structure
+
+#### Structure
 
 ```json
 {
