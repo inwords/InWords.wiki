@@ -35,10 +35,10 @@ _Request body_
 
 ```json
 {
-   "id":int,
+   "id":123,
    "WordForeign":"string",
    "WordNative":"string",
-   "serverId:int
+   "serverId:321
 }
 ```
 
