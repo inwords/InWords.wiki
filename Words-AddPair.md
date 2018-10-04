@@ -4,16 +4,15 @@ POST /api/words/addpair
 _Request body_
 ```json
 [{
-	"id":1,
-	"WordForeign":"english",
-	"WordNative":"английский"
+   "id":1,
+   "WordForeign":"english",
+   "WordNative":"английский"
 },
 {
-	"id":2,
-	"WordForeign":"world",
-	"WordNative":"мир"
-}
-]
+   "id":2,
+   "WordForeign":"world",
+   "WordNative":"мир"
+}]
 ```
 
 
