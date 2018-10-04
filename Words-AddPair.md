@@ -18,16 +18,14 @@ _Request body_
 
 #### Server Answer
 ```json
-[
-    {
-        "id": 1,
-        "serverId": 4
-    },
-    {
-        "id": 2,
-        "serverId": 4
-    }
-]
+[{
+   "id": 1,
+   "serverId": 4
+},
+{
+   "id": 2,
+   "serverId": 4
+}]
 ```
 
 
