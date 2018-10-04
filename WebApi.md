@@ -2,7 +2,7 @@ A Web API is an application programming interface for either a web server or a w
 
 ### interface
 
-#### Request Token
+#### [Auth token](https://github.com/rugged-bl/InWords/wiki/Auth-token)
 Post **Header BasicAuth**
       
       api/auth/Token
