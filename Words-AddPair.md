@@ -31,7 +31,7 @@ _Request body_
 
 
 
-**Structure**
+### Structure
 
 ```json
 {
@@ -43,4 +43,6 @@ _Request body_
 ```
 
 id is **your** local base id;
+
+[C# code class model](https://github.com/rugged-bl/InWords/blob/master/WebApi/InWords.WebApi/InWords.Transfer.Data/Models/WordTranslation.cs)
 
