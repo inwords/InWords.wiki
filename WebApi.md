@@ -21,3 +21,8 @@ Put **UserInfo**
       
       api/values/GetRole
 
+#### Add WordPairs
+      
+      api/values/GetRole
+
+
