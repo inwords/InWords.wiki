@@ -29,7 +29,7 @@ _Request body_
 }]
 ```
 
-### Structure
+### Structure Explanation
 
 ```json
 {
