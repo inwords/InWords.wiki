@@ -21,8 +21,10 @@ Put **UserInfo**
       
       api/values/GetRole
 
-#### Add WordTranslation
+#### [Add WordTranslations](https://github.com/rugged-bl/InWords/wiki/Words-AddPair)
       
       api/words/addpair
+
+about WordTranslation class
 
 
