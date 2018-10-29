@@ -31,3 +31,6 @@ Put **UserInfo**
 about WordTranslation class
 
 
+#### [Sync Dictinary](https://github.com/rugged-bl/InWords/wiki/Sync_Word_pairs)
+      
+      api/words/addpair
