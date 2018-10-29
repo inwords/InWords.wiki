@@ -31,6 +31,6 @@ Put **UserInfo**
 about WordTranslation class
 
 
-#### [PushWordPairs](https://github.com/rugged-bl/InWords/wiki/Sync_Word_pairs)
+#### [PullWordPairs](https://github.com/rugged-bl/InWords/wiki/Sync_Word_pairs)
       
-      api/sync/wordPairs
+      api/sync/pullwordpairs
