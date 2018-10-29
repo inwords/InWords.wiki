@@ -10,7 +10,7 @@ POST /api/sync/pullwordpairs
 ```
 
 #### Server Answer
-
+```json
 {
     "removedServerIds": [
         0,
@@ -32,5 +32,5 @@ POST /api/sync/pullwordpairs
         }
     ]
 }
-
+```
 [C# code class model](https://github.com/rugged-bl/InWords/blob/master/WebApi/InWords.WebApi/InWords.Transfer.Data/Models/WordTranslation.cs)
