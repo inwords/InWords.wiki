@@ -25,6 +25,9 @@ Put **UserInfo**
       
       api/words/addpair
 
+#### [Delete WordTranslations](https://github.com/rugged-bl/InWords/wiki/Words-deletepair)
+      
+      api/words/deletepair
 about WordTranslation class
 
 
