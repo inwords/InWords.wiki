@@ -1,36 +1,15 @@
-A Web API is an application programming interface for either a web server or a web browser. It is a web development concept, usually limited to a web application's client-side (including any web frameworks being used), and thus usually does not include web server or browser implementation details such as SAPIs or APIs unless publicly accessible by a remote web application. [Wiki](https://en.wikipedia.org/wiki/Web_API)
+A Web API is an application programming interface for either a web server or a web browser. It is a web development concept, usually limited to a web application's client-side (including any web frameworks being used), and thus usually does not include web server or browser implementation details such as SAPIs or APIs unless publicly accessible by a remote web application. [Wiki](https://en.wikipedia.org/wiki/
 
-### interface
+User Api interface | url | description 
+------------ | ------------- | -------------
+[User registration](https://github.com/rugged-bl/InWords/wiki/Registration) | @POST api/auth/Registration | Use register new users
+[Authorization token](https://github.com/rugged-bl/InWords/wiki/Auth-token) | @POST api/auth/Token | Use to get token
+User Api interface | url | description 
+Change user info | @PUT api/User | ...
+[Test admin rules](https://github.com/rugged-bl/InWords/wiki/Registration) | @GET api/values/GetRole | ...
 
-#### [Auth token](https://github.com/rugged-bl/InWords/wiki/Auth-token)
-Post **Header BasicAuth**
-      
-      api/auth/Token
-
-#### [Add account](https://github.com/rugged-bl/InWords/wiki/Registration)
-Post **RegistrationData**
-      
-      api/auth/Registration
-
-#### Change user info
-Put **UserInfo**
-      
-      api/User
-
-#### Test auth
-      
-      api/values/GetRole
-
-#### [Add WordTranslations](https://github.com/rugged-bl/InWords/wiki/Words-AddPair)
-      
-      api/words/addpair
-
-#### [Delete WordTranslations](https://github.com/rugged-bl/InWords/wiki/Words-deletepair)
-      
-      api/words/deletepair
-about WordTranslation class
-
-
-#### [PullWordPairs](https://github.com/rugged-bl/InWords/wiki/Sync_Word_pairs)
-      
-      api/sync/pullwordpairs
+Words api interface| url | description 
+------------ | ------------- | -------------
+[Add Word translations](https://github.com/rugged-bl/InWords/wiki/Words-AddPair) | @POST api/words/addpair | add words and translations to the user's personal dictionary
+[Delete WordTranslations](https://github.com/rugged-bl/InWords/wiki/Words-deletepair) | @POST api/words/deletepair | Remove a word and its translation from the user's dictionary
+[PullWordPairs](https://github.com/rugged-bl/InWords/wiki/Sync_Word_pairs) | @POST api/sync/pullwordpairs | Download missing words from the server to the dictionary
