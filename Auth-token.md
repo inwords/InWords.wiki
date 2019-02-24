@@ -1,8 +1,6 @@
-Allow anonimoisly access
-
 To register, you must send your username and password.
 
-**@POST** /api/auth/registration
+**@POST /api/auth/registr_ation**
 ```json
 {
     "Email": "r@mail.ru",
@@ -18,6 +16,12 @@ To register, you must send your username and password.
 }
 
 ```
+
+Information | Value
+------------ | -------------
+x-api-version | 1.0
+Allow anonimoisly | yes
+
 
 ### Java code example
 ```java
