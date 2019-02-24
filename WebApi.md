@@ -7,7 +7,7 @@ User Api interface | url | description
 User Api interface | url | description 
 Change user info | @PUT api/User | ...
 [Test admin rules](https://github.com/rugged-bl/InWords/wiki/Registration) | @GET api/values/GetRole | ...
-
+***
 Words api interface| url | description 
 ------------ | ------------- | -------------
 [Add Word translations](https://github.com/rugged-bl/InWords/wiki/Words-AddPair) | @POST api/words/addpair | add words and translations to the user's personal dictionary
