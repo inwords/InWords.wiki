@@ -11,12 +11,13 @@ Authorization | Bearer [access_token](https://github.com/rugged-bl/InWords/wiki/
 (_Requested /api/Users/)
 ```json
 {
-   "userID": _yourID_,
+   "userID": 12,
    "nickName": "Yournick",
    "avatarPath": null,
    "expirience": 0,
    "account": null
 }
+_12 this is an example of your authorized user id_
 
 ### Server Answer example **user by id**
 (_Requested /api/Users/20_)
