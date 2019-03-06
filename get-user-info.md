@@ -8,7 +8,7 @@ x-api-version | 1.0
 Authorization | Bearer [access_token](https://github.com/rugged-bl/InWords/wiki/Auth-token)
 
 ### Server Answer example
-
+(_Requested /api/Users/20_)
 ```json
 {
    "userID": 20,
@@ -17,6 +17,4 @@ Authorization | Bearer [access_token](https://github.com/rugged-bl/InWords/wiki/
    "expirience": 0,
    "account": null
 }
-
-_Requested /api/Users/20_
 ```
