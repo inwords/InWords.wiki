@@ -17,6 +17,7 @@ Authorization | Bearer [access_token](https://github.com/rugged-bl/InWords/wiki/
    "expirience": 0,
    "account": null
 }
+```
 _12 this is an example of your authorized user id_
 
 ### Server Answer example **user by id**
